@@ -1,0 +1,57 @@
+.section2 {
+    background-color: #3B181E;
+    max-width: 1600px;
+    height: 800px;
+    display: flex;
+    color: white;
+    margin: auto;
+}
+
+.mini2 img {
+    width: 400px;
+    height: 300px;
+    margin-left: 130px;
+    position: absolute;
+    z-index: 1;
+}
+
+.Card {
+    display: flex;
+    margin-top: 150px;
+}
+
+.mini {
+    padding-left: 250px;
+}
+
+.aki {
+    letter-spacing: 5px;
+}
+
+.btn-Card {
+    margin-top: 54px;
+    padding: 10px 20px 10px 20px;
+    background: none;
+    border: none;
+    border: solid white;
+    color: white;
+}
+
+.pir {
+    padding-top: 30px;
+    letter-spacing: 1px;
+}
+
+.linil {
+    padding-top: 20px;
+}
+
+.pustoy {
+    width: 400px;
+    height: 300px;
+    border: 2px solid white;
+    position: relative;
+    z-index: 2;
+    margin-top: 170px;
+    margin-left: 150px;
+}

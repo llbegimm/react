@@ -1,0 +1,108 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+ 
+ 
+ 
+ .footer {
+    max-width: 1600px;
+    height:1025px;
+    background-image: url(../../assets/cvety.jpg);
+    background-repeat: no-repeat;
+    margin: auto;
+}
+
+.footer1 {
+    display: flex;
+    color: white;
+    justify-content: space-around;
+    padding-top: 40px;
+    opacity: 0.7
+}
+
+.footer1 ul {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.h5 {
+    font-size: 15px;
+    margin-top: 20px;
+    letter-spacing: 1px;
+}
+
+.button {
+    margin-top: 80px;
+    margin-left: 680px;
+    padding: 13px 30px;
+    font-size: 10px;
+    background: black;
+    color: white;
+    opacity: 0.5;
+    border-color: white;
+}
+
+.footer3 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 170px;
+}
+.mmm{
+    height: 60px;
+    margin-top: 60px;
+    padding-right: 10px;
+}
+.inn{
+    padding-left: 30px;
+}
+.text{
+    padding-right: 30px;
+}
+.kras{
+    width: 1520px;
+    margin-top: 20px;
+}
+
+
+.h1{
+  align-items: center;
+  padding-top: 170px;
+  font-size: 40px;
+  text-align: center;
+  /* font-weight: 100; */
+  
+color: white;
+opacity: 0.8;
+
+}
+    .card {
+    /* width: 360px; */
+    background-color: #3a1e1e; 
+}
+
+
+.konecc{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.dlina{
+    width: 1520px;
+    padding-top: 150px;
+}
+.ins{
+    padding-left: 60px;
+}
+.bb{
+    padding-right: 60px;
+}
+.knopk{
+    height: 120px;
+    padding-top: 60px;
+}
